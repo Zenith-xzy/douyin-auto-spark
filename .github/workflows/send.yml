@@ -7,9 +7,6 @@ on:
         description: Only verify login and friends without sending
         type: boolean
         default: false
-  schedule:
-    - cron: "0 7 * * *"
-      timezone: "Asia/Shanghai"
 
 concurrency:
   group: douyin-daily-sender
