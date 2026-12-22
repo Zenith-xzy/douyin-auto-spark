@@ -1,14 +1,24 @@
 {
-  "friends": ["好友A", "好友B"],
+  "friends": [
+    "替换为好友昵称"
+  ],
   "messages": [
-    {"type": "text", "value": "今天也要开心呀 😊"},
-    {"type": "sticker", "value": "比心"}
+    {
+      "type": "sticker",
+      "value": "爱心"
+    }
   ],
   "stickers": {
-    "比心": {"label": "比心", "category": "常用", "fallback_index": 3}
+    "爱心": {
+      "label": "爱心",
+      "category": "常用"
+    }
   },
-  "send_interval_seconds": {"min": 3, "max": 8},
-  "prevent_duplicates": false,
+  "send_interval_seconds": {
+    "min": 3,
+    "max": 8
+  },
+  "prevent_duplicates": true,
   "target_open_retries": 1,
   "target_open_timeout_seconds": 15
 }
